@@ -1,0 +1,2 @@
+Welcome to the digitalgrowindia wiki!
+DIGITAL GROW INDIA  is a  new skill development organisation. Our Mission is to education share to the people in a short Amount and to make all the people aware of LEARN as well as EARN.Our vision is to eliminate the unemployment rate through new skills. #digitalgrowindia #officialdigitalgrowindia @digitalgrowindia #workfromhome
